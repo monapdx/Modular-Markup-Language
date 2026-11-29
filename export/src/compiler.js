@@ -272,8 +272,8 @@ function compileTimeline(node, depth, options) {
   const lines = [TIMELINE_STYLES, `${pad}<section class="mml-timeline">`];
 
   if (start && end) {
-    const range = `${textContent(start)}–${textContent(end)}`;
-    lines.push(`${pad}  <h2>${escapeText(range)}</h2>`);
+    const range = `${escapeText(textContent(start))}&ndash;${escapeText(textContent(end))}`;
+    lines.push(`${pad}  <h2>${range}</h2>`);
   }
 
   const events = childrenElements(node, "event");

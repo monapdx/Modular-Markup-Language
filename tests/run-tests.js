@@ -325,7 +325,7 @@ year-end
   assertIncludes(html, '<ol role="list">');
   assertIncludes(html, ".mml-timeline > ol::before");
   assertIncludes(html, ".mml-timeline > ol > li::before");
-  assertIncludes(html, "<h2>2020–2024</h2>");
+  assertIncludes(html, "<h2>2020&ndash;2024</h2>");
   assertIncludes(html, "<strong>2021-06-01</strong>");
   assertIncludes(html, "<p>Launch day &amp; open house.</p>");
   assertIncludes(html, "<strong>2022-07-04</strong>");
@@ -344,7 +344,7 @@ end year
 
   const result = processSource(source);
   assertTrue(result.valid);
-  assertIncludes(result.html, "<h2>2000–2015</h2>");
+  assertIncludes(result.html, "<h2>2000&ndash;2015</h2>");
   assertIncludes(result.html, "<strong>09-14-2001</strong>");
 });
 

@@ -140,16 +140,16 @@ A structured set of related tags.`;
   assertTrue(validation.valid);
 
   const html = compile(ast);
-  assertIncludes(html, "<glossary>");
-  assertIncludes(html, "<word>");
-  assertIncludes(html, "<definition>");
-  assertIncludes(html, "<synonym>");
-  assertIncludes(html, "<antonym>");
-  assertIncludes(html, "<origin>");
-  assertIncludes(html, "<usage>");
-  assertIncludes(html, "<text>A system of tags that structure meaning.</text>");
-  assertIncludes(html, "<text>A structured set of related tags.</text>");
-  assertIncludes(html, "</glossary>");
+  assertIncludes(html, '<dl class="mml-glossary">');
+  assertIncludes(html, "<dt><strong>markup</strong></dt>");
+  assertIncludes(html, "<dd>A system of tags that structure meaning.</dd>");
+  assertIncludes(html, "<dd><strong>Synonym:</strong> tagging</dd>");
+  assertIncludes(html, "<dd><strong>Antonym:</strong> plaintext</dd>");
+  assertIncludes(html, "<dd><strong>Origin:</strong> From Middle English marken.</dd>");
+  assertIncludes(html, "<dd><strong>Usage:</strong> Authors use markup to describe documents.</dd>");
+  assertIncludes(html, "<dt><strong>schema</strong></dt>");
+  assertIncludes(html, "<dd>A structured set of related tags.</dd>");
+  assertIncludes(html, "</dl>");
 });
 
 test("word without glossary", () => {

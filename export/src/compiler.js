@@ -193,6 +193,36 @@ function compileCalendar(node, depth) {
   return `${indent}<calendar>\n${table}\n${indent}</calendar>`;
 }
 
+const GLOSSARY_FIELD_LABELS = new Map([
+  ["synonym", "Synonym"],
+  ["antonym", "Antonym"],
+  ["origin", "Origin"],
+  ["usage", "Usage"],
+]);
+
+/** Render glossary entries using native HTML description lists. */
+function compileGlossary(node, depth) {
+  const pad = "  ".repeat(depth);
+  const lines = [`${pad}<dl class="mml-glossary">`];
+
+  for (const word of childrenElements(node, "word")) {
+    lines.push(`${pad}  <dt><strong>${escapeText(textContent(word))}</strong></dt>`);
+    for (const field of childrenElements(word, "definition")) {
+      lines.push(`${pad}  <dd>${escapeText(elementTextContent(field))}</dd>`);
+    }
+    for (const field of word.children) {
+      if (field.type !== "element") continue;
+      const label = GLOSSARY_FIELD_LABELS.get(field.name);
+      if (label) {
+        lines.push(`${pad}  <dd><strong>${label}:</strong> ${escapeText(elementTextContent(field))}</dd>`);
+      }
+    }
+  }
+
+  lines.push(`${pad}</dl>`);
+  return lines.join("\n");
+}
+
 /** Render a survey as an accessible HTML form. Responses need a form handler to be collected. */
 function compileSurvey(node, depth) {
   const pad = "  ".repeat(depth);
@@ -298,6 +328,8 @@ function compileNode(node, depth, options = {}) {
 
   /** @type {string[]} */
   const lines = [];
+
+  if (node.name === "glossary") return compileGlossary(node, depth);
 
   if (node.name === "survey") return compileSurvey(node, depth);
 

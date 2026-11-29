@@ -7,6 +7,12 @@
     <language>en</language>
     <atom:link href="https://raw.githubusercontent.com/monapdx/Modular-Markup-Language/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Add glossary examples and MML packages</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/5e46fa10194cf4477fb0c2bf81ae1691b6521e1d</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/5e46fa10194cf4477fb0c2bf81ae1691b6521e1d</guid>
+      <pubDate>Sun, 29 Nov 2026 21:49:30 GMT</pubDate>
+    </item>
+    <item>
       <title>Render glossaries as HTML description lists</title>
       <link>https://github.com/monapdx/Modular-Markup-Language/commit/044026a1e70299bce130ca04be0273eedf8f4615</link>
       <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/044026a1e70299bce130ca04be0273eedf8f4615</guid>
@@ -149,12 +155,6 @@
       <link>https://github.com/monapdx/Modular-Markup-Language/commit/50a97e8fce9e9990a2afd5af44b80fbd123dc7cd</link>
       <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/50a97e8fce9e9990a2afd5af44b80fbd123dc7cd</guid>
       <pubDate>Wed, 30 Sep 2026 06:27:28 GMT</pubDate>
-    </item>
-    <item>
-      <title>Add survey schema and form compilation (#12)</title>
-      <link>https://github.com/monapdx/Modular-Markup-Language/commit/48710e6c6c366c79b7ec19dd44247c99be2197b4</link>
-      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/48710e6c6c366c79b7ec19dd44247c99be2197b4</guid>
-      <pubDate>Sun, 27 Sep 2026 07:55:59 GMT</pubDate>
     </item>
   </channel>
 </rss>

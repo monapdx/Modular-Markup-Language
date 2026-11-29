@@ -7,6 +7,12 @@
     <language>en</language>
     <atom:link href="https://raw.githubusercontent.com/monapdx/Modular-Markup-Language/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Update glossary.html</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/de5fe1b4656afa56d715e5ef90c84f16d4e97b84</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/de5fe1b4656afa56d715e5ef90c84f16d4e97b84</guid>
+      <pubDate>Sun, 29 Nov 2026 21:50:52 GMT</pubDate>
+    </item>
+    <item>
       <title>Add glossary examples and MML packages</title>
       <link>https://github.com/monapdx/Modular-Markup-Language/commit/5e46fa10194cf4477fb0c2bf81ae1691b6521e1d</link>
       <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/5e46fa10194cf4477fb0c2bf81ae1691b6521e1d</guid>
@@ -149,12 +155,6 @@
       <link>https://github.com/monapdx/Modular-Markup-Language/commit/19c3a642bc0fcf00b7d2af6c4687aeae377d2eb9</link>
       <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/19c3a642bc0fcf00b7d2af6c4687aeae377d2eb9</guid>
       <pubDate>Wed, 30 Sep 2026 07:32:38 GMT</pubDate>
-    </item>
-    <item>
-      <title>Add files via upload</title>
-      <link>https://github.com/monapdx/Modular-Markup-Language/commit/50a97e8fce9e9990a2afd5af44b80fbd123dc7cd</link>
-      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/50a97e8fce9e9990a2afd5af44b80fbd123dc7cd</guid>
-      <pubDate>Wed, 30 Sep 2026 06:27:28 GMT</pubDate>
     </item>
   </channel>
 </rss>

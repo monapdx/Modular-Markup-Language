@@ -1,0 +1,30 @@
+glossary
+word
+Caret
+definition
+The blinking marker that shows where the next character will appear in a text editor.
+synonym
+Insertion point
+usage
+Move the caret to the beginning of the line before typing.
+
+word
+Delimiter
+definition
+A character or sequence of characters that separates parts of a text or data file.
+usage
+A comma is the delimiter in a typical CSV file.
+
+word
+Linting
+definition
+Checking source files for potential errors and violations of a set of rules.
+usage
+Linting flagged a variable that was declared but never used.
+
+word
+Idempotent
+definition
+Describes an operation that produces the same final state whether you apply it once or several times.
+usage
+A command that turns off a light is idempotent because running it again leaves the light off.

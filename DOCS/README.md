@@ -4,6 +4,8 @@ category: documentation
 ---
 # Modular Markup (MML)
 
+[![Subscribe via RSS](https://img.shields.io/badge/Subscribe-RSS-orange?logo=rss)](https://raw.githubusercontent.com/monapdx/Modular-Markup-Language/main/feed.xml)
+
 [![SUGGEST A TAG](https://github.com/monapdx/Modular-Markup-Language/blob/main/assets/suggest-tag.svg?raw=true)](https://github.com/monapdx/Modular-Markup-Language/issues/new?template=propose-tag.yml) [![PROPOSE A SCHEMA](https://github.com/monapdx/Modular-Markup-Language/blob/main/assets/propose-schema.svg?raw=true)](https://github.com/monapdx/Modular-Markup-Language/issues/new?template=submit-schema.yml)
 
 [![TAGS](https://raw.githubusercontent.com/monapdx/Modular-Markup-Language/main/assets/tags.svg)](https://github.com/monapdx/Modular-Markup-Language/blob/main/DOCS/TAGS.md) [![SPECIFICATIONS](https://github.com/monapdx/Modular-Markup-Language/blob/main/assets/specification.svg?raw=true)](https://github.com/monapdx/Modular-Markup-Language/blob/main/DOCS/SPEC.md) [![DEPENDENCIES](https://github.com/monapdx/Modular-Markup-Language/blob/main/assets/dependencies.svg?raw=true)](https://github.com/monapdx/Modular-Markup-Language/blob/main/DOCS/DEPENDENCIES.md)

@@ -1,0 +1,160 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Modular Markup Language (MML)</title>
+    <link>https://github.com/monapdx/Modular-Markup-Language</link>
+    <description>Recent changes to the MML specification, documentation, and tooling.</description>
+    <language>en</language>
+    <atom:link href="https://raw.githubusercontent.com/monapdx/Modular-Markup-Language/main/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Add project section badge assets</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/72b32617d7f53624b9f3746ec8f721280470c7ec</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/72b32617d7f53624b9f3746ec8f721280470c7ec</guid>
+      <pubDate>Sun, 01 Nov 2026 10:08:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>Update README.md</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/0ba6f9953b820116643232ca6c9af40989dba3ba</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/0ba6f9953b820116643232ca6c9af40989dba3ba</guid>
+      <pubDate>Thu, 29 Oct 2026 17:23:41 GMT</pubDate>
+    </item>
+    <item>
+      <title>Add files via upload</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/a92b5a279ff5d5bed6efdfb51304e86e11cc339a</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/a92b5a279ff5d5bed6efdfb51304e86e11cc339a</guid>
+      <pubDate>Thu, 29 Oct 2026 17:21:26 GMT</pubDate>
+    </item>
+    <item>
+      <title>Add dependencies badge to README</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/f198474120e4ce65874d25a505d39cf820b236b2</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/f198474120e4ce65874d25a505d39cf820b236b2</guid>
+      <pubDate>Thu, 29 Oct 2026 17:20:19 GMT</pubDate>
+    </item>
+    <item>
+      <title>Update README.md</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/16b1296cb1a7c91d2ade1dba15cd7a3469dbddce</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/16b1296cb1a7c91d2ade1dba15cd7a3469dbddce</guid>
+      <pubDate>Thu, 29 Oct 2026 17:19:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>Update README.md</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/8950ea5d94b60ac2b38a2add02af7ee17906a8af</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/8950ea5d94b60ac2b38a2add02af7ee17906a8af</guid>
+      <pubDate>Thu, 29 Oct 2026 17:15:55 GMT</pubDate>
+    </item>
+    <item>
+      <title>Add files via upload</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/1985499775c562ce4d5618fabfc48caa60771357</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/1985499775c562ce4d5618fabfc48caa60771357</guid>
+      <pubDate>Thu, 29 Oct 2026 17:14:26 GMT</pubDate>
+    </item>
+    <item>
+      <title>Fix TAGS image link in README</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/1f933dac6780710d6d68660ce0a80e6ae4269911</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/1f933dac6780710d6d68660ce0a80e6ae4269911</guid>
+      <pubDate>Thu, 29 Oct 2026 17:12:53 GMT</pubDate>
+    </item>
+    <item>
+      <title>Fix link formatting for TAGS image in README</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/e2a225aa56767531358a82e0d5f9354693c40034</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/e2a225aa56767531358a82e0d5f9354693c40034</guid>
+      <pubDate>Thu, 29 Oct 2026 17:12:12 GMT</pubDate>
+    </item>
+    <item>
+      <title>Update README.md</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/1b9e298ce16009d3fac9afc3ea29550ade662d27</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/1b9e298ce16009d3fac9afc3ea29550ade662d27</guid>
+      <pubDate>Thu, 29 Oct 2026 17:10:59 GMT</pubDate>
+    </item>
+    <item>
+      <title>Fix link to TAGS documentation in README</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/393f3fa579785faf2b026d3ef42dca28315506b9</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/393f3fa579785faf2b026d3ef42dca28315506b9</guid>
+      <pubDate>Thu, 29 Oct 2026 17:09:29 GMT</pubDate>
+    </item>
+    <item>
+      <title>Update README.md</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/ddfe0e5ff89dea30435185955d0e61d87f6b377a</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/ddfe0e5ff89dea30435185955d0e61d87f6b377a</guid>
+      <pubDate>Thu, 29 Oct 2026 17:09:09 GMT</pubDate>
+    </item>
+    <item>
+      <title>Add files via upload</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/f401b37ade78819fcd54a7ec777aead955d1cb83</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/f401b37ade78819fcd54a7ec777aead955d1cb83</guid>
+      <pubDate>Thu, 29 Oct 2026 17:08:19 GMT</pubDate>
+    </item>
+    <item>
+      <title>Create img.svg</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/0a2e71bb527c22f04a745e1104b079abdbf3fe15</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/0a2e71bb527c22f04a745e1104b079abdbf3fe15</guid>
+      <pubDate>Thu, 29 Oct 2026 17:07:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Update crossword-mml-generator.html</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/3af54fa2e365a9974384811173486913ad0e68d0</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/3af54fa2e365a9974384811173486913ad0e68d0</guid>
+      <pubDate>Fri, 02 Oct 2026 08:08:53 GMT</pubDate>
+    </item>
+    <item>
+      <title>Show maintenance findings in Actions logs and job summary</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/bec00b62cb7f5d1efa22830b40e9d25562cf442a</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/bec00b62cb7f5d1efa22830b40e9d25562cf442a</guid>
+      <pubDate>Wed, 30 Sep 2026 08:05:08 GMT</pubDate>
+    </item>
+    <item>
+      <title>Add repository maintenance scripts and automated reports</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/19c3a642bc0fcf00b7d2af6c4687aeae377d2eb9</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/19c3a642bc0fcf00b7d2af6c4687aeae377d2eb9</guid>
+      <pubDate>Wed, 30 Sep 2026 07:32:38 GMT</pubDate>
+    </item>
+    <item>
+      <title>Add files via upload</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/50a97e8fce9e9990a2afd5af44b80fbd123dc7cd</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/50a97e8fce9e9990a2afd5af44b80fbd123dc7cd</guid>
+      <pubDate>Wed, 30 Sep 2026 06:27:28 GMT</pubDate>
+    </item>
+    <item>
+      <title>Add survey schema and form compilation (#12)</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/48710e6c6c366c79b7ec19dd44247c99be2197b4</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/48710e6c6c366c79b7ec19dd44247c99be2197b4</guid>
+      <pubDate>Sun, 27 Sep 2026 07:55:59 GMT</pubDate>
+    </item>
+    <item>
+      <title>Document ebook schema and add parser example (#11)</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/ac78f0b60e279c8b63138de9b6675482ada56152</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/ac78f0b60e279c8b63138de9b6675482ada56152</guid>
+      <pubDate>Sun, 27 Sep 2026 06:18:23 GMT</pubDate>
+    </item>
+    <item>
+      <title>Add files via upload</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/ca10936daae3dcce80b83917289a7ab6abf6da4c</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/ca10936daae3dcce80b83917289a7ab6abf6da4c</guid>
+      <pubDate>Sun, 27 Sep 2026 06:13:41 GMT</pubDate>
+    </item>
+    <item>
+      <title>Add crossword grid schema and parser support (#9)</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/43f28ec82dbeca7255b6e2c98564de7f813f22c4</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/43f28ec82dbeca7255b6e2c98564de7f813f22c4</guid>
+      <pubDate>Sun, 27 Sep 2026 05:47:32 GMT</pubDate>
+    </item>
+    <item>
+      <title>Add crossword grid schema and parser support</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/0d21d2e646d363913b281415fe20fb7c2da79c66</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/0d21d2e646d363913b281415fe20fb7c2da79c66</guid>
+      <pubDate>Sun, 27 Sep 2026 05:45:41 GMT</pubDate>
+    </item>
+    <item>
+      <title>Add comprehensive neo-brutalist export CSS styling</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/e35720999962964576214741c7b2702d953ba2bb</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/e35720999962964576214741c7b2702d953ba2bb</guid>
+      <pubDate>Mon, 20 Jul 2026 22:15:17 GMT</pubDate>
+    </item>
+    <item>
+      <title>Move built JS into export/src and update refs</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/e22c99eb6a6db36b331e45727cfaaee2bc25e3fb</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/e22c99eb6a6db36b331e45727cfaaee2bc25e3fb</guid>
+      <pubDate>Wed, 15 Jul 2026 21:00:39 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

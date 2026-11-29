@@ -1,0 +1,32 @@
+name: Update MML RSS feed
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mml-rss
+
+jobs:
+  update-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Generate and publish feed
+        run: |
+          python3 scripts/update-mml-feed.py
+          if git diff --quiet -- feed.xml; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add feed.xml
+          git commit -m 'Refresh MML project RSS feed'
+          git push origin HEAD:main

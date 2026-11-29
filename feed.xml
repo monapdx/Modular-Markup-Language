@@ -7,6 +7,24 @@
     <language>en</language>
     <atom:link href="https://raw.githubusercontent.com/monapdx/Modular-Markup-Language/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Restore live MML parser access from TAGS.md</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/65f2907f7e98328c28af38e62fbd4fcca1b7b169</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/65f2907f7e98328c28af38e62fbd4fcca1b7b169</guid>
+      <pubDate>Sun, 29 Nov 2026 21:11:36 GMT</pubDate>
+    </item>
+    <item>
+      <title>Restore live MML parser access from LINKS.md</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/947717ae1f01835a7b830291dcc2fe1811b486aa</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/947717ae1f01835a7b830291dcc2fe1811b486aa</guid>
+      <pubDate>Sun, 29 Nov 2026 21:11:35 GMT</pubDate>
+    </item>
+    <item>
+      <title>Restore live MML parser access from README.md</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/66bafbf3b9c07f8a316d4915b04ccfdda770d8ef</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/66bafbf3b9c07f8a316d4915b04ccfdda770d8ef</guid>
+      <pubDate>Sun, 29 Nov 2026 21:11:34 GMT</pubDate>
+    </item>
+    <item>
       <title>Add project section badge assets</title>
       <link>https://github.com/monapdx/Modular-Markup-Language/commit/72b32617d7f53624b9f3746ec8f721280470c7ec</link>
       <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/72b32617d7f53624b9f3746ec8f721280470c7ec</guid>
@@ -137,24 +155,6 @@
       <link>https://github.com/monapdx/Modular-Markup-Language/commit/43f28ec82dbeca7255b6e2c98564de7f813f22c4</link>
       <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/43f28ec82dbeca7255b6e2c98564de7f813f22c4</guid>
       <pubDate>Sun, 27 Sep 2026 05:47:32 GMT</pubDate>
-    </item>
-    <item>
-      <title>Add crossword grid schema and parser support</title>
-      <link>https://github.com/monapdx/Modular-Markup-Language/commit/0d21d2e646d363913b281415fe20fb7c2da79c66</link>
-      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/0d21d2e646d363913b281415fe20fb7c2da79c66</guid>
-      <pubDate>Sun, 27 Sep 2026 05:45:41 GMT</pubDate>
-    </item>
-    <item>
-      <title>Add comprehensive neo-brutalist export CSS styling</title>
-      <link>https://github.com/monapdx/Modular-Markup-Language/commit/e35720999962964576214741c7b2702d953ba2bb</link>
-      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/e35720999962964576214741c7b2702d953ba2bb</guid>
-      <pubDate>Mon, 20 Jul 2026 22:15:17 GMT</pubDate>
-    </item>
-    <item>
-      <title>Move built JS into export/src and update refs</title>
-      <link>https://github.com/monapdx/Modular-Markup-Language/commit/e22c99eb6a6db36b331e45727cfaaee2bc25e3fb</link>
-      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/e22c99eb6a6db36b331e45727cfaaee2bc25e3fb</guid>
-      <pubDate>Wed, 15 Jul 2026 21:00:39 GMT</pubDate>
     </item>
   </channel>
 </rss>

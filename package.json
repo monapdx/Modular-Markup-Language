@@ -1,13 +1,10 @@
 {
   "name": "@monapdx/mml",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "description": "Plain-text semantic markup parser, validator, and compiler",
   "license": "UNLICENSED",
   "exports": "./export/src/index.js",
-  "files": [
-    "export/src/"
-  ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/monapdx/Modular-Markup-Language.git"
@@ -28,5 +25,12 @@
     "build:schema-index": "node scripts/generate-schema-index.mjs",
     "maintenance": "node scripts/maintenance-report.mjs",
     "check": "npm test && npm run check:tags && npm run check:examples && npm run check:paths && npm run check:links"
-  }
+  },
+  "bin": {
+    "mml": "bin/mml.js"
+  },
+  "files": [
+    "export/src/",
+    "bin/"
+  ]
 }

@@ -7,6 +7,12 @@
     <language>en</language>
     <atom:link href="https://raw.githubusercontent.com/monapdx/Modular-Markup-Language/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Render timelines as readable HTML event lists</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/d2b1b6a066f5067a86683ca7849cf43c70070bd1</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/d2b1b6a066f5067a86683ca7849cf43c70070bd1</guid>
+      <pubDate>Sun, 29 Nov 2026 21:54:03 GMT</pubDate>
+    </item>
+    <item>
       <title>Update glossary.html</title>
       <link>https://github.com/monapdx/Modular-Markup-Language/commit/de5fe1b4656afa56d715e5ef90c84f16d4e97b84</link>
       <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/de5fe1b4656afa56d715e5ef90c84f16d4e97b84</guid>
@@ -149,12 +155,6 @@
       <link>https://github.com/monapdx/Modular-Markup-Language/commit/bec00b62cb7f5d1efa22830b40e9d25562cf442a</link>
       <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/bec00b62cb7f5d1efa22830b40e9d25562cf442a</guid>
       <pubDate>Wed, 30 Sep 2026 08:05:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Add repository maintenance scripts and automated reports</title>
-      <link>https://github.com/monapdx/Modular-Markup-Language/commit/19c3a642bc0fcf00b7d2af6c4687aeae377d2eb9</link>
-      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/19c3a642bc0fcf00b7d2af6c4687aeae377d2eb9</guid>
-      <pubDate>Wed, 30 Sep 2026 07:32:38 GMT</pubDate>
     </item>
   </channel>
 </rss>

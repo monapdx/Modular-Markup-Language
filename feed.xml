@@ -7,6 +7,12 @@
     <language>en</language>
     <atom:link href="https://raw.githubusercontent.com/monapdx/Modular-Markup-Language/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Render glossaries as HTML description lists</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/044026a1e70299bce130ca04be0273eedf8f4615</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/044026a1e70299bce130ca04be0273eedf8f4615</guid>
+      <pubDate>Sun, 29 Nov 2026 21:48:46 GMT</pubDate>
+    </item>
+    <item>
       <title>Add an mml command for compiling files</title>
       <link>https://github.com/monapdx/Modular-Markup-Language/commit/25ef5b27be80d85c91f2d6233e6a2fb664ac788f</link>
       <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/25ef5b27be80d85c91f2d6233e6a2fb664ac788f</guid>
@@ -149,12 +155,6 @@
       <link>https://github.com/monapdx/Modular-Markup-Language/commit/48710e6c6c366c79b7ec19dd44247c99be2197b4</link>
       <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/48710e6c6c366c79b7ec19dd44247c99be2197b4</guid>
       <pubDate>Sun, 27 Sep 2026 07:55:59 GMT</pubDate>
-    </item>
-    <item>
-      <title>Document ebook schema and add parser example (#11)</title>
-      <link>https://github.com/monapdx/Modular-Markup-Language/commit/ac78f0b60e279c8b63138de9b6675482ada56152</link>
-      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/ac78f0b60e279c8b63138de9b6675482ada56152</guid>
-      <pubDate>Sun, 27 Sep 2026 06:18:23 GMT</pubDate>
     </item>
   </channel>
 </rss>

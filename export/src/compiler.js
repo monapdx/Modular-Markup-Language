@@ -200,12 +200,76 @@ const GLOSSARY_FIELD_LABELS = new Map([
   ["usage", "Usage"],
 ]);
 
+const TIMELINE_STYLES = `<style>
+.mml-timeline {
+  box-sizing: border-box;
+  max-width: 48rem;
+  margin: 1.5rem auto;
+  padding: clamp(1rem, 4vw, 2rem);
+  border: 1px solid #dce5e4;
+  border-radius: 1rem;
+  background: #f4f8f7;
+  color: #172d30;
+  font: 1rem/1.55 system-ui, sans-serif;
+}
+.mml-timeline > h2 {
+  margin: 0 0 1.25rem;
+  color: inherit;
+  font-size: clamp(1.5rem, 5vw, 2rem);
+  line-height: 1.2;
+}
+.mml-timeline > ol {
+  position: relative;
+  display: grid;
+  gap: .9rem;
+  margin: 0;
+  padding: 0 0 0 1.75rem;
+  list-style: none;
+}
+.mml-timeline > ol::before {
+  content: "";
+  position: absolute;
+  inset: 1.25rem auto .75rem .375rem;
+  width: 2px;
+  background: #83ada8;
+}
+.mml-timeline > ol > li {
+  position: relative;
+  margin: 0;
+  padding: .8rem 1rem;
+  border: 1px solid #dce5e4;
+  border-radius: .65rem;
+  background: #fff;
+  overflow-wrap: anywhere;
+}
+.mml-timeline > ol > li::before {
+  content: "";
+  position: absolute;
+  top: 1.25rem;
+  left: -1.75rem;
+  box-sizing: border-box;
+  width: .875rem;
+  height: .875rem;
+  border: 2px solid #f4f8f7;
+  border-radius: 50%;
+  background: #23776e;
+}
+.mml-timeline > ol > li > strong {
+  display: block;
+  color: #22665f;
+  font-variant-numeric: tabular-nums;
+}
+.mml-timeline > ol > li > p {
+  margin: .25rem 0 0;
+}
+</style>`;
+
 /** Render the year range and events as a readable HTML list. */
 function compileTimeline(node, depth, options) {
   const pad = "  ".repeat(depth);
   const start = childElement(node, "start-year");
   const end = childElement(node, "end-year");
-  const lines = [`${pad}<section class="mml-timeline">`];
+  const lines = [TIMELINE_STYLES, `${pad}<section class="mml-timeline">`];
 
   if (start && end) {
     const range = `${textContent(start)}–${textContent(end)}`;
@@ -214,7 +278,7 @@ function compileTimeline(node, depth, options) {
 
   const events = childrenElements(node, "event");
   if (events.length > 0) {
-    lines.push(`${pad}  <ol>`);
+    lines.push(`${pad}  <ol role="list">`);
     for (const event of events) {
       lines.push(`${pad}    <li>`);
       for (const child of event.children) {

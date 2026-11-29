@@ -322,6 +322,9 @@ year-end
   assertTrue(validate(ast).valid);
   const html = compile(ast);
   assertIncludes(html, '<section class="mml-timeline">');
+  assertIncludes(html, '<ol role="list">');
+  assertIncludes(html, ".mml-timeline > ol::before");
+  assertIncludes(html, ".mml-timeline > ol > li::before");
   assertIncludes(html, "<h2>2020–2024</h2>");
   assertIncludes(html, "<strong>2021-06-01</strong>");
   assertIncludes(html, "<p>Launch day &amp; open house.</p>");

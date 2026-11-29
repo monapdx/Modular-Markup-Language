@@ -12,6 +12,8 @@ category: documentation
 
 **A meaning-first markup language that remains readable as plain text.**
 
+**[Open the MML parser](https://monapdx.github.io/Modular-Markup-Language/FILES/)** to parse, validate, and compile MML in your browser.
+
 Modular Markup (MML) is a semantic markup language designed around a simple idea:
 
 > Documents should describe meaning, not formatting.
@@ -296,7 +298,7 @@ Have a multi-tag schema idea? **[Submit a schema](https://github.com/monapdx/Mod
 * **[PROPOSED.md](PROPOSED.md)** — proposed tags and schemas
 * **[SYNONYMS.md](SYNONYMS.md)** — synonym mappings
 * **[LINKS.md](LINKS.md)** — links and navigation
-* **[Parser demo](../export/FILES/index.html)** — live parse, validate, and compile
+* **[Parser demo](https://monapdx.github.io/Modular-Markup-Language/FILES/)** — live parse, validate, and compile
 
 The language is actively evolving and many schemas, validation rules, and compilation targets remain under discussion.
 
@@ -326,7 +328,7 @@ Do you have a more advanced tag idea? **[SUBMIT A SCHEMA](https://github.com/mon
 
 You can read the full **[SPEC](/DOCS/SPEC.md)** here. 
 
-Try the **[PARSER](../export/FILES/index.html)**.
+Try the **[PARSER](https://monapdx.github.io/Modular-Markup-Language/FILES/)**.
 
 ---
 ## TAGS

@@ -1,30 +1,26 @@
-glossary
-word
-Caret
-definition
-The blinking marker that shows where the next character will appear in a text editor.
-synonym
-Insertion point
-usage
-Move the caret to the beginning of the line before typing.
+timeline
+start-year
+2022
 
-word
-Delimiter
-definition
-A character or sequence of characters that separates parts of a text or data file.
-usage
-A comma is the delimiter in a typical CSV file.
+event
+date
+2022-03-12
+The first issue comes out with a print run of 30 copies.
 
-word
-Linting
-definition
-Checking source files for potential errors and violations of a set of rules.
-usage
-Linting flagged a variable that was declared but never used.
+event
+date
+2022-09-24
+A local record shop starts carrying the zine.
 
-word
-Idempotent
-definition
-Describes an operation that produces the same final state whether you apply it once or several times.
-usage
-A command that turns off a light is idempotent because running it again leaves the light off.
+event
+date
+2023-05-06
+The zine hosts its first swap meet for local writers and artists.
+
+event
+date
+2024-02-17
+Every back issue becomes available in a free online archive.
+
+end-year
+2024

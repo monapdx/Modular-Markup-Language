@@ -1,8 +1,20 @@
 {
-  "name": "semantic-markup",
+  "name": "@monapdx/mml",
   "version": "0.1.0",
   "type": "module",
   "description": "Plain-text semantic markup parser, validator, and compiler",
+  "license": "UNLICENSED",
+  "exports": "./export/src/index.js",
+  "files": [
+    "export/src/"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/monapdx/Modular-Markup-Language.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "test": "node tests/run-tests.js",
     "build-notes": "node scripts/build-notes-html.mjs",

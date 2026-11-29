@@ -7,6 +7,12 @@
     <language>en</language>
     <atom:link href="https://raw.githubusercontent.com/monapdx/Modular-Markup-Language/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Preserve timeline range dash in terminal exports</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/e1358c4f27d42833e715e0187cd6b84e91eb262e</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/e1358c4f27d42833e715e0187cd6b84e91eb262e</guid>
+      <pubDate>Sun, 29 Nov 2026 22:19:31 GMT</pubDate>
+    </item>
+    <item>
       <title>Style exported MML timelines with event markers</title>
       <link>https://github.com/monapdx/Modular-Markup-Language/commit/0aa95e448803cc9b0776a937312da59fc8f9d2e1</link>
       <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/0aa95e448803cc9b0776a937312da59fc8f9d2e1</guid>
@@ -149,12 +155,6 @@
       <link>https://github.com/monapdx/Modular-Markup-Language/commit/0a2e71bb527c22f04a745e1104b079abdbf3fe15</link>
       <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/0a2e71bb527c22f04a745e1104b079abdbf3fe15</guid>
       <pubDate>Thu, 29 Oct 2026 17:07:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Update crossword-mml-generator.html</title>
-      <link>https://github.com/monapdx/Modular-Markup-Language/commit/3af54fa2e365a9974384811173486913ad0e68d0</link>
-      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/3af54fa2e365a9974384811173486913ad0e68d0</guid>
-      <pubDate>Fri, 02 Oct 2026 08:08:53 GMT</pubDate>
     </item>
   </channel>
 </rss>

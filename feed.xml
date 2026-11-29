@@ -7,6 +7,12 @@
     <language>en</language>
     <atom:link href="https://raw.githubusercontent.com/monapdx/Modular-Markup-Language/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Prepare @monapdx/mml for npm publishing</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/fe9f41d48d8d143ca4a7635d360f2d5d93b00087</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/fe9f41d48d8d143ca4a7635d360f2d5d93b00087</guid>
+      <pubDate>Sun, 29 Nov 2026 21:21:30 GMT</pubDate>
+    </item>
+    <item>
       <title>Restore live MML parser access from TAGS.md</title>
       <link>https://github.com/monapdx/Modular-Markup-Language/commit/65f2907f7e98328c28af38e62fbd4fcca1b7b169</link>
       <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/65f2907f7e98328c28af38e62fbd4fcca1b7b169</guid>
@@ -149,12 +155,6 @@
       <link>https://github.com/monapdx/Modular-Markup-Language/commit/ca10936daae3dcce80b83917289a7ab6abf6da4c</link>
       <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/ca10936daae3dcce80b83917289a7ab6abf6da4c</guid>
       <pubDate>Sun, 27 Sep 2026 06:13:41 GMT</pubDate>
-    </item>
-    <item>
-      <title>Add crossword grid schema and parser support (#9)</title>
-      <link>https://github.com/monapdx/Modular-Markup-Language/commit/43f28ec82dbeca7255b6e2c98564de7f813f22c4</link>
-      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/43f28ec82dbeca7255b6e2c98564de7f813f22c4</guid>
-      <pubDate>Sun, 27 Sep 2026 05:47:32 GMT</pubDate>
     </item>
   </channel>
 </rss>

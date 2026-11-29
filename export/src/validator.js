@@ -633,7 +633,7 @@ function validateTimelineRange(node, errors) {
     const dateNode = childrenNamed(event, "date")[0];
     if (!dateNode) continue;
 
-    const dateText = elementTextContent(dateNode);
+    const [dateText] = elementTextContent(dateNode).split("\n");
     const dateYear = parseYearFromDateText(dateText);
     if (dateYear === null) continue;
 

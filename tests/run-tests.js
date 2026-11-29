@@ -309,13 +309,24 @@ year-start
 event
 date
 2021-06-01
-Launch day.
+Launch day & open house.
+event
+date
+2022-07-04
+Second event.
 year-end
 2024`;
 
   const { ast, errors } = parse(source);
   assertEqual(errors, []);
   assertTrue(validate(ast).valid);
+  const html = compile(ast);
+  assertIncludes(html, '<section class="mml-timeline">');
+  assertIncludes(html, "<h2>2020–2024</h2>");
+  assertIncludes(html, "<strong>2021-06-01</strong>");
+  assertIncludes(html, "<p>Launch day &amp; open house.</p>");
+  assertIncludes(html, "<strong>2022-07-04</strong>");
+  assertIncludes(html, "<p>Second event.</p>");
 });
 
 test("timeline with spaced end year alias", () => {
@@ -330,8 +341,8 @@ end year
 
   const result = processSource(source);
   assertTrue(result.valid);
-  assertIncludes(result.html, "<end-year>");
-  assertIncludes(result.html, "<text>2015</text>");
+  assertIncludes(result.html, "<h2>2000–2015</h2>");
+  assertIncludes(result.html, "<strong>09-14-2001</strong>");
 });
 
 test("timeline event date outside range", () => {
@@ -341,6 +352,7 @@ year-start
 event
 date
 09-14-1945
+An event outside the range.
 year-end
 2015`;
 

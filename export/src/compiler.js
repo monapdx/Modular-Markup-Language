@@ -200,6 +200,45 @@ const GLOSSARY_FIELD_LABELS = new Map([
   ["usage", "Usage"],
 ]);
 
+/** Render the year range and events as a readable HTML list. */
+function compileTimeline(node, depth, options) {
+  const pad = "  ".repeat(depth);
+  const start = childElement(node, "start-year");
+  const end = childElement(node, "end-year");
+  const lines = [`${pad}<section class="mml-timeline">`];
+
+  if (start && end) {
+    const range = `${textContent(start)}–${textContent(end)}`;
+    lines.push(`${pad}  <h2>${escapeText(range)}</h2>`);
+  }
+
+  const events = childrenElements(node, "event");
+  if (events.length > 0) {
+    lines.push(`${pad}  <ol>`);
+    for (const event of events) {
+      lines.push(`${pad}    <li>`);
+      for (const child of event.children) {
+        if (child.type === "element" && child.name === "date") {
+          // Opening-tag-only source can put the description under the date.
+          const [date, ...description] = textContent(child).split("\n");
+          if (date) lines.push(`${pad}      <strong>${escapeText(date)}</strong>`);
+          if (description.length) {
+            lines.push(`${pad}      <p>${escapeText(description.join("\n"))}</p>`);
+          }
+        } else if (child.type === "text") {
+          lines.push(`${pad}      <p>${escapeText(child.value)}</p>`);
+        } else {
+          lines.push(compileNode(child, depth + 3, options));
+        }
+      }
+      lines.push(`${pad}    </li>`);
+    }
+    lines.push(`${pad}  </ol>`);
+  }
+  lines.push(`${pad}</section>`);
+  return lines.join("\n");
+}
+
 /** Render glossary entries using native HTML description lists. */
 function compileGlossary(node, depth) {
   const pad = "  ".repeat(depth);
@@ -328,6 +367,8 @@ function compileNode(node, depth, options = {}) {
 
   /** @type {string[]} */
   const lines = [];
+
+  if (node.name === "timeline") return compileTimeline(node, depth, options);
 
   if (node.name === "glossary") return compileGlossary(node, depth);
 

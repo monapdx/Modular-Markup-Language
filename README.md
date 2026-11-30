@@ -4,6 +4,9 @@ MML is a meaning-first markup language that remains readable as plain text. This
 
 **[Open the live parser](https://monapdx.github.io/Modular-Markup-Language/FILES/)** · **[Project documentation](https://github.com/monapdx/Modular-Markup-Language/blob/main/DOCS/README.md)** · **[Language specification](https://github.com/monapdx/Modular-Markup-Language/blob/main/DOCS/SPEC.md)**
 
+![GitHub commit activity](https://img.shields.io/github/commit-activity/w/monapdx/Modular-Markup-Language)
+
+
 ## Compile a file in your terminal
 
 Save this as `example.mml`:

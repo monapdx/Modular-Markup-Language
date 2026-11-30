@@ -7,6 +7,12 @@
     <language>en</language>
     <atom:link href="https://raw.githubusercontent.com/monapdx/Modular-Markup-Language/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Update README.md</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/fc96dbabb9c9523e12ba6da039d228f1b584d1bb</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/fc96dbabb9c9523e12ba6da039d228f1b584d1bb</guid>
+      <pubDate>Mon, 30 Nov 2026 12:04:58 GMT</pubDate>
+    </item>
+    <item>
       <title>Add timeline example</title>
       <link>https://github.com/monapdx/Modular-Markup-Language/commit/ba51b717bbd6d372fea43c29086dd820e6dde5d9</link>
       <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/ba51b717bbd6d372fea43c29086dd820e6dde5d9</guid>
@@ -149,12 +155,6 @@
       <link>https://github.com/monapdx/Modular-Markup-Language/commit/ddfe0e5ff89dea30435185955d0e61d87f6b377a</link>
       <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/ddfe0e5ff89dea30435185955d0e61d87f6b377a</guid>
       <pubDate>Thu, 29 Oct 2026 17:09:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Add files via upload</title>
-      <link>https://github.com/monapdx/Modular-Markup-Language/commit/f401b37ade78819fcd54a7ec777aead955d1cb83</link>
-      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/f401b37ade78819fcd54a7ec777aead955d1cb83</guid>
-      <pubDate>Thu, 29 Oct 2026 17:08:19 GMT</pubDate>
     </item>
   </channel>
 </rss>

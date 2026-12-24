@@ -7,6 +7,18 @@
     <language>en</language>
     <atom:link href="https://raw.githubusercontent.com/monapdx/Modular-Markup-Language/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Link crossword builder from parser demo</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/b0fcb984892073ffb3fc6da01799696716961ad1</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/b0fcb984892073ffb3fc6da01799696716961ad1</guid>
+      <pubDate>Thu, 24 Dec 2026 12:29:11 GMT</pubDate>
+    </item>
+    <item>
+      <title>Publish crossword MML builder in Pages export</title>
+      <link>https://github.com/monapdx/Modular-Markup-Language/commit/052a09b2bff0e37bf9615c25dd1c2385c7d19abe</link>
+      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/052a09b2bff0e37bf9615c25dd1c2385c7d19abe</guid>
+      <pubDate>Thu, 24 Dec 2026 12:29:09 GMT</pubDate>
+    </item>
+    <item>
       <title>Update README.md</title>
       <link>https://github.com/monapdx/Modular-Markup-Language/commit/fc96dbabb9c9523e12ba6da039d228f1b584d1bb</link>
       <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/fc96dbabb9c9523e12ba6da039d228f1b584d1bb</guid>
@@ -143,18 +155,6 @@
       <link>https://github.com/monapdx/Modular-Markup-Language/commit/1b9e298ce16009d3fac9afc3ea29550ade662d27</link>
       <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/1b9e298ce16009d3fac9afc3ea29550ade662d27</guid>
       <pubDate>Thu, 29 Oct 2026 17:10:59 GMT</pubDate>
-    </item>
-    <item>
-      <title>Fix link to TAGS documentation in README</title>
-      <link>https://github.com/monapdx/Modular-Markup-Language/commit/393f3fa579785faf2b026d3ef42dca28315506b9</link>
-      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/393f3fa579785faf2b026d3ef42dca28315506b9</guid>
-      <pubDate>Thu, 29 Oct 2026 17:09:29 GMT</pubDate>
-    </item>
-    <item>
-      <title>Update README.md</title>
-      <link>https://github.com/monapdx/Modular-Markup-Language/commit/ddfe0e5ff89dea30435185955d0e61d87f6b377a</link>
-      <guid isPermaLink="true">https://github.com/monapdx/Modular-Markup-Language/commit/ddfe0e5ff89dea30435185955d0e61d87f6b377a</guid>
-      <pubDate>Thu, 29 Oct 2026 17:09:09 GMT</pubDate>
     </item>
   </channel>
 </rss>

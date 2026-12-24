@@ -61,6 +61,22 @@
 
     button:hover { background: var(--hot-pink); color: var(--white); }
 
+    .control-link {
+      display: inline-flex;
+      align-items: center;
+      font-family: "Arial Black", Arial, sans-serif;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: var(--black);
+      background: var(--white);
+      border: 3px solid var(--black);
+      box-shadow: 4px 4px 0 var(--black);
+      padding: 0.5rem 0.85rem;
+    }
+
+    .control-link:hover, .control-link:focus-visible { background: var(--hot-pink); color: var(--white); }
+
     .layout {
       display: grid;
       grid-template-columns: 1fr;
@@ -235,6 +251,7 @@
     <button type="button" id="example-btn">Load Argument Example</button>
     <button type="button" id="calendar-btn">Load Calendar Example</button>
     <button type="button" id="crossword-btn">Load Crossword Example</button>
+    <a class="control-link" href="../crossword-mml-generator.html">Open Crossword Builder ↗</a>
     <button type="button" id="ebook-btn">Load Ebook Example</button>
     <button type="button" id="survey-btn">Load Survey Example</button>
     <button type="button" id="clear-btn">Clear</button>
